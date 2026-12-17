@@ -1,5 +1,5 @@
 context:
-  version: "3.4.2"
+  version: "3.4.3"
 
 package:
   name: vue-language-server
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/@vue/language-server/-/language-server-${{ version }}.tgz
-  sha256: 1c1345d623cac609da2eda7c19438f5b40daf5e17a771950604133cf318e013a
+  sha256: c5971473398ff4e160737d07828fe3fa22ad3dd3abc4d4df838123ee5a56ffbc
 
 build:
   number: 0
